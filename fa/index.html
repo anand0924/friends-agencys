@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends Agency | Transform Your Digital Marketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        .testimonial-card:hover {
+            transform: scale(1.02);
+        }
+        .cta-pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(59, 130, 246, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold text-blue-600">Friends Agency</a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-blue-600">Services</a>
+                    <a href="#results" class="text-gray-700 hover:text-blue-600">Results</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600">About Us</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-blue-600">Testimonials</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="hidden md:hidden py-4">
+                <a href="#services" class="block py-2 text-gray-700 hover:text-blue-600">Services</a>
+                <a href="#results" class="block py-2 text-gray-700 hover:text-blue-600">Results</a>
+                <a href="#about" class="block py-2 text-gray-700 hover:text-blue-600">About Us</a>
+                <a href="#testimonials" class="block py-2 text-gray-700 hover:text-blue-600">Testimonials</a>
+                <a href="#contact" class="block py-2 px-4 mt-3 bg-blue-600 text-white rounded-md text-center hover:bg-blue-700">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white">
+        <div class="container mx-auto px-6 py-20 md:py-32">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">Grow Your Business With Our <span class="text-yellow-300">Proven</span> Digital Marketing Strategies</h1>
+                    <p class="text-xl mb-8">We help businesses like yours increase revenue, attract more customers, and dominate your market through data-driven marketing solutions.</p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#contact" class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-4 px-8 rounded-lg text-center transition duration-300 cta-pulse">
+                            Get Your Free Strategy Session
+                        </a>
+                        <a href="#results" class="bg-white hover:bg-gray-100 text-blue-600 font-bold py-4 px-8 rounded-lg text-center transition duration-300">
+                            See Our Results
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Digital Marketing Team" class="rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="bg-gray-50 py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-blue-600">250+</div>
+                    <div class="text-gray-600">Happy Clients</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-blue-600">5M+</div>
+                    <div class="text-gray-600">Revenue Generated</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-blue-600">97%</div>
+                    <div class="text-gray-600">Client Retention</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-blue-600">10+</div>
+                    <div class="text-gray-600">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our <span class="text-blue-600">Comprehensive</span> Marketing Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">We offer end-to-end digital marketing solutions tailored to your business goals</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 feature-card transition duration-300">
+                    <div class="text-blue-600 mb-4">
+                        <i class="fas fa-chart-line text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">SEO Optimization</h3>
+                    <p class="text-gray-600 mb-6">Dominate search rankings and drive qualified traffic to your website with our white-hat SEO strategies.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Keyword Research</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> On-Page Optimization</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Technical SEO Audit</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Content Strategy</li>
+                    </ul>
+                    <a href="#contact" class="text-blue-600 font-semibold hover:text-blue-800 flex items-center">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 feature-card transition duration-300">
+                    <div class="text-blue-600 mb-4">
+                        <i class="fas fa-ad text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Paid Advertising</h3>
+                    <p class="text-gray-600 mb-6">Get immediate traffic and conversions with our precisely targeted ad campaigns across all platforms.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Google Ads Management</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Facebook/Instagram Ads</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> LinkedIn Advertising</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Remarketing Campaigns</li>
+                    </ul>
+                    <a href="#contact" class="text-blue-600 font-semibold hover:text-blue-800 flex items-center">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 feature-card transition duration-300">
+                    <div class="text-blue-600 mb-4">
+                        <i class="fas fa-envelope-open-text text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Email Marketing</h3>
+                    <p class="text-gray-600 mb-6">Convert subscribers into loyal customers with our high-converting email marketing sequences.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> List Building Strategies</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Automated Campaigns</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Segmentation & Personalization</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> A/B Testing</li>
+                    </ul>
+                    <a href="#contact" class="text-blue-600 font-semibold hover:text-blue-800 flex items-center">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Real <span class="text-blue-600">Results</span> We've Delivered</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">See how we've transformed businesses just like yours</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                <!-- Case Study 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <div class="text-center text-white p-6">
+                            <div class="text-4xl font-bold mb-2">320%</div>
+                            <div class="text-xl">Increase in Organic Traffic</div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Ecommerce Store Growth</h3>
+                        <p class="text-gray-600 mb-6">Implemented a comprehensive SEO strategy that increased organic traffic by 320% and boosted sales by 210% in 8 months.</p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden mr-4">
+                                <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Client" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <div class="font-semibold">Sarah Johnson</div>
+                                <div class="text-gray-600 text-sm">CEO, Fashion Boutique</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case Study 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <div class="text-center text-white p-6">
+                            <div class="text-4xl font-bold mb-2">5.2x</div>
+                            <div class="text-xl">ROI on Ad Spend</div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">B2B Lead Generation</h3>
+                        <p class="text-gray-600 mb-6">Redesigned and optimized LinkedIn ad campaigns resulting in a 5.2x ROI and 140% more qualified leads at 30% lower cost.</p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden mr-4">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <div class="font-semibold">Michael Chen</div>
+                                <div class="text-gray-600 text-sm">Founder, SaaS Company</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#contact" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-lg transition duration-300">
+                    Get Similar Results For Your Business
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Why Choose <span class="text-blue-600">Friends Agency</span></h2>
+                    <p class="text-gray-600 mb-6 text-lg">We're not just another marketing agency. We become an extension of your team, deeply invested in your success.</p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i class="fas fa-check text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700"><strong>Data-Driven Approach:</strong> We make decisions based on analytics, not guesses</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i class="fas fa-check text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700"><strong>Transparent Reporting:</strong> Real-time dashboards show exactly where your money is going</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i class="fas fa-check text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700"><strong>Dedicated Team:</strong> You'll work directly with senior strategists, not junior account managers</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i class="fas fa-check text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700"><strong>Proven Framework:</strong> Our methodology has been refined over 10+ years and 250+ clients</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                        Meet Our Team
+                    </a>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Our Team" class="rounded-lg shadow-xl">
+                        <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-lg shadow-lg w-3/4">
+                            <div class="text-4xl font-bold text-blue-600 mb-2">1 year</div>
+                            <div class="text-gray-700">Years of combined experience in our leadership team</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">What Our <span class="text-blue-600">Clients</span> Say</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Don't just take our word for it - hear from businesses we've helped grow</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md testimonial-card">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Friends Agency transformed our online presence. Our website traffic tripled in just 4 months, and we're now ranking for competitive keywords we never thought possible."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Client" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <div class="font-semibold">Lisa Rodriguez</div>
+                            <div class="text-gray-600 text-sm">Marketing Director, HealthTech</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md testimonial-card">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"The team at Friends Agency understands our business better than any agency we've worked with. Their PPC campaigns consistently deliver 4-5x ROAS, which is unheard of in our industry."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Client" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <div class="font-semibold">David Wilson</div>
+                            <div class="text-gray-600 text-sm">CEO, Home Services</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-md testimonial-card">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"From strategy to execution, Friends Agency has been instrumental in scaling our business. Their email marketing campaigns alone generate 35% of our monthly revenue."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Client" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <div class="font-semibold">Emily Park</div>
+                            <div class="text-gray-600 text-sm">Founder, Ecommerce Brand</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-20 bg-blue-600 text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Transform Your Marketing?</h2>
+                <p class="text-xl mb-8">Schedule your free 30-minute strategy session with our team. We'll analyze your current marketing and provide actionable insights to grow your business.</p>
+                
+                <div class="bg-white rounded-lg shadow-xl p-8 max-w-2xl mx-auto">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Book Your Free Consultation</h3>
+                    <form id="contactForm" class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-800">
+                            </div>
+                            <div>
+                                <input type="email" placeholder="Email Address" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-800">
+                            </div>
+                        </div>
+                        <div>
+                            <input type="tel" placeholder="Phone Number" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-800">
+                        </div>
+                        <div>
+                            <input type="text" placeholder="Company Name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-800">
+                        </div>
+                        <div>
+                            <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-800">
+                                <option value="">What service are you interested in?</option>
+                                <option value="seo">SEO Services</option>
+                                <option value="ppc">Paid Advertising</option>
+                                <option value="social">Social Media Marketing</option>
+                                <option value="email">Email Marketing</option>
+                                <option value="full">Full Marketing Strategy</option>
+                            </select>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-6 rounded-lg transition duration-300">
+                                Get My Free Strategy Session
+                            </button>
+                        </div>
+                        <p class="text-gray-500 text-sm">We respect your privacy. Your information will never be shared.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Friends Agency</h3>
+                    <p class="text-gray-400">Helping businesses grow through data-driven digital marketing strategies since 2012.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">SEO Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Paid Advertising</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Social Media Marketing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Content Marketing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Case Studies</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Connect With Us</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    <p class="text-gray-400">hello@friendsagency.com</p>
+                    <p class="text-gray-400">+1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Friends Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Here you would normally send the form data to your server
+            alert('Thank you for your submission! We will contact you shortly.');
+            this.reset();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+<p style="border-radius: 8px; text-align: center; font-size: 12px; color: #fff; margin-top: 16px;position: fixed; left: 8px; bottom: 8px; z-index: 10; background: rgba(0, 0, 0, 0.8); padding: 4px 8px;">Made with <img src="https://enzostvs-deepsite.hf.space/logo.svg" alt="DeepSite Logo" style="width: 16px; height: 16px; vertical-align: middle;display:inline-block;margin-right:3px;filter:brightness(0) invert(1);"><a href="https://enzostvs-deepsite.hf.space" style="color: #fff;text-decoration: underline;" target="_blank" >DeepSite</a> - 🧬 <a href="https://enzostvs-deepsite.hf.space?remix=anandvpgs9/friends-agencys" style="color: #fff;text-decoration: underline;" target="_blank" >Remix</a></p></body>
+</html>
